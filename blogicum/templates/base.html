@@ -22,10 +22,5 @@
       </div>
     </main>
     {% include "includes/footer.html" %}
-    {% if user.is_authenticated %}
-      <form id="logout-form" action="{% url 'logout' %}" method="post" hidden>
-        {% csrf_token %}
-      </form>
-    {% endif %}
   </body>
 </html>
